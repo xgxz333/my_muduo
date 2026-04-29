@@ -1,0 +1,15 @@
+# 忽略编译目录
+build/
+bin/
+lib/
+
+# 忽略 VS Code 配置文件（可选，如果你不想分享个人的编辑器配置）
+.vscode/
+
+# 忽略可执行文件和临时文件
+*.o
+*.so
+*.a
+*.out
+examples/echo_server
+tests/smoke_test
